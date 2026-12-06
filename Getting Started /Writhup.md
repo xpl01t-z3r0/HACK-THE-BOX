@@ -89,3 +89,9 @@ gobuster dir -u http://154.57.164.72:32333 -w /usr/share/seclists/Discovery/Web-
 
 <img width="1838" height="952" alt="image" src="https://github.com/user-attachments/assets/52640919-174f-43ae-851c-18c169dee4ad" />
 
+<img width="1282" height="538" alt="image" src="https://github.com/user-attachments/assets/2d056216-ddde-42ad-83a2-bbad4750e59b" />
+
+<img width="1760" height="520" alt="image" src="https://github.com/user-attachments/assets/f2cdfadf-ac43-4b1d-866a-09d35707a44e" />
+
+# Public Exploits
+
