@@ -95,3 +95,39 @@ gobuster dir -u http://154.57.164.72:32333 -w /usr/share/seclists/Discovery/Web-
 
 # Public Exploits
 
+```
+(root㉿kali)-[~/Desktop/HTB/sts]
+└─# nmap -A 154.57.164.81                             
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-07-21 13:47 EDT
+Nmap scan report for 154-57-164-81.static.isp.htb.systems (154.57.164.81)
+Host is up (0.13s latency).
+Not shown: 913 filtered tcp ports (no-response), 86 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+53/tcp open  domain  Unbound
+| dns-nsid: 
+|   NSID: dac07 (6461633037)
+|_  id.server: dac07
+Aggressive OS guesses: Linux 3.0 (87%), HP P2000 G3 NAS device (87%), Android 5.0.1 (Linux 3.10) (87%), Amazon Fire TV (87%), QNAP QTS 5.0 (Linux 5.10) (87%), Linux 2.6.32 (87%), Linux 3.2 (87%), Linux 3.8 (87%), Linux 4.10 (87%), Android TV OS 11 (Linux 4.19) (87%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 15 hops
+
+TRACEROUTE (using port 21571/tcp)
+HOP RTT       ADDRESS
+1   19.14 ms  192.168.0.1
+2   3.45 ms   10.10.20.1
+3   9.46 ms   192.168.192.57
+4   42.16 ms  10.161.6.1
+5   21.42 ms  10.56.86.73
+6   ...
+7   63.79 ms  157.119.185.48.summitiig.net (157.119.185.48)
+8   ... 9
+10  223.88 ms be4.core3.par2.he.net (184.104.193.5)
+11  ...
+12  223.92 ms be6.core2.ams2.he.net (184.104.197.186)
+13  223.92 ms hack-the-box-ltd.e0-1.switch2.ams2.he.net (216.66.83.99)
+14  196.77 ms 149.6.129.245
+15  195.54 ms 154-57-164-81.static.isp.htb.systems (154.57.164.81)
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 36.98 seconds
+```
