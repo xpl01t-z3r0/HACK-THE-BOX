@@ -187,3 +187,11 @@ msf auxiliary(scanner/http/wp_simple_backup_file_read) > cat /root/.msf4/loot/20
 <img width="2650" height="1386" alt="image" src="https://github.com/user-attachments/assets/b2f58c30-d84c-4e3c-ab9c-d9a9bbdcdde2" />
 
 
+<img width="1632" height="184" alt="image" src="https://github.com/user-attachments/assets/477de516-d304-4a15-afa6-55406e9be69f" />
+
+<img width="2650" height="352" alt="image" src="https://github.com/user-attachments/assets/6b323d7c-1300-487a-847c-bec39917664e" />
+<img width="1998" height="178" alt="image" src="https://github.com/user-attachments/assets/0074758d-2549-404e-b311-c0d97147069d" />
+
+#Privilege Escalation
+
+
